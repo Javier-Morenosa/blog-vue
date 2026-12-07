@@ -25,8 +25,8 @@ function formatDate(dateStr) {
           Javier<br>Sánchez Moreno
         </h1>
         <p class="hero-subtitle text-secondary">
-          AI engineer at Banco Santander. Exploring LLMs, agentic systems,
-          and the vertex of artificial intelligence.
+          AI engineer at Banco Santander. I research evaluation, retrieval
+          and feedback loops for LLM systems.
         </p>
         <p class="scroll-hint mono text-tertiary">
           <span class="prompt-char">$</span> scroll ↓ or wait
