@@ -5,7 +5,7 @@ import vue from '@vitejs/plugin-vue'
 // With a custom domain, base should be '/'
 export default defineConfig({
   plugins: [vue()],
-  base: '/',
+  base: '/blog-vue/',
   server: {
     port: 5173,
     open: true

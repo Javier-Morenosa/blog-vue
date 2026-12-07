@@ -22,6 +22,8 @@
 
           <p>
             My repos include
+            <a href="https://github.com/Javier-Morenosa/RotBench" target="_blank" rel="noopener">RotBench</a>
+            (correction-grid evaluation for multimodal LLMs),
             <a href="https://github.com/Javier-Morenosa/reranker-research" target="_blank" rel="noopener">reranker-research</a>
             (listwise reranker + DSPy on BEIR) and
             <a href="https://github.com/Javier-Morenosa/classifier-optimizer" target="_blank" rel="noopener">classifier-optimizer</a>
@@ -29,9 +31,9 @@
           </p>
 
           <p>
-            I work with Ollama Cloud (glm-5.2 preferred) and local models
-            (Mistral, Gemma). Currently exploring how modular LLM pipelines
-            with strict Pydantic validation can improve clinical NLP tasks.
+            My research focuses on evaluation, retrieval and feedback loops for
+            LLM systems: how to measure them, how to adapt them, and how to make
+            the evidence reproducible.
           </p>
         </div>
 
